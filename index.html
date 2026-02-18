@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Trimsulin — Landing Page Gap Analysis</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a30;--card:#17213d;--text:#e8ecf8;--muted:#a7b1cc;--line:#2a365e;--accent:#7aa2ff;--good:#34d399;--warn:#fbbf24;--bad:#f87171}
+    *{box-sizing:border-box} body{margin:0;font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(180deg,#0b1020,#0d1326);color:var(--text)}
+    .wrap{max-width:1100px;margin:36px auto;padding:0 18px}
+    .hero{background:radial-gradient(1200px 500px at 0% 0%,#1f2f5f 0%,#121a30 45%,#121a30 100%);border:1px solid var(--line);border-radius:18px;padding:26px}
+    h1{margin:0 0 8px;font-size:2rem;line-height:1.15} h2{margin:0 0 10px;font-size:1.35rem} h3{margin:0 0 8px;font-size:1.05rem}
+    p{margin:0 0 10px}.muted{color:var(--muted)}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.chip{padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#0f1730;color:#c6d0ee;font-size:.85rem}
+    .grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+    .kpi{display:flex;gap:12px;align-items:center}.score{font-size:1.65rem;font-weight:700}
+    .badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:.75rem;font-weight:700}.bad{background:rgba(248,113,113,.16);color:#fecaca}.warn{background:rgba(251,191,36,.16);color:#fde68a}.good{background:rgba(52,211,153,.16);color:#bbf7d0}
+    .section{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+    ol,ul{margin:8px 0 0 18px;padding:0} li{margin:7px 0}
+    table{width:100%;border-collapse:collapse;margin-top:8px;background:#101730;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+    th,td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+    th{background:#0d1530;color:#cbd5f5}
+    .why{color:#c9d3f3}
+    .footer{margin:20px 0 6px;color:#9db0df;font-size:.92rem}
+    a{color:var(--accent)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Trimsulin Original Landing Page — Marketing Gap Analysis</h1>
+      <p class="muted">Focused on conversion messaging, copy quality, section architecture, persuasion flow, and brand voice consistency (not technical performance).</p>
+      <div class="kpi">
+        <div class="score">Grade: C+</div>
+        <span class="badge warn">Needs strategic rewrite, not just visual polish</span>
+      </div>
+      <div class="meta">
+        <span class="chip">Prepared: 2026-02-18 02:11 UTC</span>
+        <span class="chip">Primary gap: unclear buyer journey</span>
+        <span class="chip">Primary risk: claim-to-proof disconnect</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>1) Strategic Positioning Gaps</h2>
+      <div class="grid g2">
+        <article class="card">
+          <h3>Category claim &gt; unique position</h3>
+          <p>Strong headline claim exists, but the page does not fully explain a defensible “only we…” position.</p>
+          <p class="why"><strong>Why it matters:</strong> high claims without clear uniqueness feel replaceable.</p>
+        </article>
+        <article class="card">
+          <h3>Audience is too broad</h3>
+          <p>Copy talks to nearly all weight-loss visitors instead of a sharp primary persona.</p>
+          <p class="why"><strong>Why it matters:</strong> weak self-identification lowers urgency and intent.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>2) Message Architecture Gaps</h2>
+      <ul>
+        <li><strong>No clear persuasion sequence.</strong> Current order dilutes momentum and decision confidence.</li>
+        <li><strong>Competing CTA intents.</strong> “Get Started”, “Add to Cart”, “About”, and “Join” split user attention.</li>
+      </ul>
+      <h3 style="margin-top:12px">Recommended section order</h3>
+      <ol>
+        <li>Outcome promise</li>
+        <li>Who it’s for / not for</li>
+        <li>How it works (3-step model)</li>
+        <li>Proof (data + testimonial structure)</li>
+        <li>Plan selector (Starter / Accelerated / Complete)</li>
+        <li>FAQ (objection handling)</li>
+        <li>Risk reversal</li>
+        <li>Final CTA</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>3) Copy & Voice Gaps</h2>
+      <table>
+        <thead>
+          <tr><th>Observed Pattern</th><th>Gap</th><th>Recommended Change</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Generic brand language (“science-backed”, “nature-driven”)</td>
+            <td>Sounds category-standard, not ownable</td>
+            <td>Replace with concrete standards, mechanism clarity, and expected outcomes language</td>
+          </tr>
+          <tr>
+            <td>Very strong promise, limited in-page proof context</td>
+            <td>Claim-to-proof trust friction</td>
+            <td>Add “Evidence Snapshot” under claim: sample, timeframe, comparator, limitation</td>
+          </tr>
+          <tr>
+            <td>Tone swings between hype + wellness + legal</td>
+            <td>Inconsistent voice</td>
+            <td>Adopt one voice: confident, precise, supportive, transparent</td>
+          </tr>
+          <tr>
+            <td>Bottom-heavy disclaimers</td>
+            <td>Compliance feels detached from promise</td>
+            <td>Place plain-language qualification near key claims and CTAs</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>4) Missing Sections (Critical)</h2>
+      <div class="grid g3">
+        <article class="card"><span class="badge bad">Missing</span><h3>Who it’s for / not for</h3><p>Qualifies users and increases relevance.</p></article>
+        <article class="card"><span class="badge bad">Missing</span><h3>How it works</h3><p>Simple mechanism reduces skepticism.</p></article>
+        <article class="card"><span class="badge bad">Missing</span><h3>Plan selector</h3><p>Guides choice and removes decision fatigue.</p></article>
+        <article class="card"><span class="badge warn">Weak</span><h3>Objection FAQ</h3><p>Must answer timeline, safety, fit, expectations.</p></article>
+        <article class="card"><span class="badge bad">Missing</span><h3>Expectation timeline</h3><p>Sets realistic progress milestones.</p></article>
+        <article class="card"><span class="badge warn">Weak</span><h3>Risk reversal</h3><p>Reduces purchase anxiety.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>5) Prioritized Recommended Changes</h2>
+      <table>
+        <thead><tr><th>Priority</th><th>Change</th><th>Impact</th><th>Reason</th></tr></thead>
+        <tbody>
+          <tr><td><strong>P1</strong></td><td>Rewrite hero (audience + mechanism + realistic outcome)</td><td><span class="badge good">High</span></td><td>Improves first-5-second clarity and relevance</td></tr>
+          <tr><td><strong>P1</strong></td><td>Add How-it-Works and Plan Selector modules</td><td><span class="badge good">High</span></td><td>Creates a logical path from interest to purchase</td></tr>
+          <tr><td><strong>P1</strong></td><td>Unify CTA ladder by section intent</td><td><span class="badge good">High</span></td><td>Reduces friction from competing actions</td></tr>
+          <tr><td><strong>P2</strong></td><td>Embed evidence snapshots near major claims</td><td><span class="badge warn">Med-High</span></td><td>Builds trust without requiring off-page clicks</td></tr>
+          <tr><td><strong>P2</strong></td><td>Restructure testimonials as measurable outcomes</td><td><span class="badge warn">Medium</span></td><td>Turns social proof from decorative to persuasive</td></tr>
+          <tr><td><strong>P3</strong></td><td>Integrate plain-language compliance throughout</td><td><span class="badge warn">Medium</span></td><td>Aligns credibility across promise and qualification</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <p class="footer">Bottom line: the current page is visually competent but strategically incomplete. Biggest gains will come from message architecture and proof framing, not additional cosmetic tweaks.</p>
+  </main>
+</body>
+</html>
